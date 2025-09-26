@@ -1,0 +1,15 @@
+{
+  "tpc_c": {},
+  "tpc_h": {},
+  "tpc_ds": {},
+  "tpc_e": {},
+  "tpc_iot": {},
+  "tpc_di": {
+    "extract_avg_ms": 21.333646774291992,
+    "transform_avg_ms": 3.6683082580566406,
+    "quality_check_avg_ms": 1.7702102661132812,
+    "total_operations": 15
+  },
+  "start_time": "2025-09-25 15:11:59.734895",
+  "end_time": "2025-09-25 15:11:59.908318"
+}

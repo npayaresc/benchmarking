@@ -1,0 +1,17 @@
+{
+  "tpc_c": {},
+  "tpc_h": {},
+  "tpc_ds": {},
+  "tpc_e": {},
+  "tpc_iot": {
+    "total_operations": 92,
+    "throughput_ops": 9.2,
+    "avg_latency_ms": 6.205880123635997,
+    "ingestion_count": 20,
+    "analytics_count": 37,
+    "monitoring_count": 35
+  },
+  "tpc_di": {},
+  "start_time": "2025-09-25 15:01:45.097090",
+  "end_time": "2025-09-25 15:01:55.234884"
+}

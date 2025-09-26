@@ -1,0 +1,24 @@
+{
+  "database_type": "singlestore",
+  "tpc_c": {
+    "total_transactions": 11519,
+    "throughput_tps": 191.98333333333332,
+    "new_order_count": 3714,
+    "payment_count": 7805,
+    "avg_latency_ms": 3.1740358072660566,
+    "p99_latency_ms": 14.51420783996582
+  },
+  "tpc_h": {},
+  "tpc_ds": {},
+  "tpc_e": {},
+  "tpc_iot": {
+    "total_operations": 489,
+    "throughput_ops": 16.3,
+    "avg_latency_ms": 8.196402181145604,
+    "ingestion_count": 234,
+    "analytics_count": 255
+  },
+  "tpc_di": {},
+  "start_time": "2025-09-26 13:29:04.021918",
+  "end_time": "2025-09-26 13:30:56.674599"
+}

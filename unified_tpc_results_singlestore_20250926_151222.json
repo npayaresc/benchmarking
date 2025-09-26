@@ -1,0 +1,18 @@
+{
+  "database_type": "singlestore",
+  "tpc_c": {
+    "total_transactions": 10372,
+    "throughput_tps": 345.73333333333335,
+    "new_order_count": 704,
+    "payment_count": 9668,
+    "avg_latency_ms": 1.6856070333496282,
+    "p99_latency_ms": 6.215810775756836
+  },
+  "tpc_h": {},
+  "tpc_ds": {},
+  "tpc_e": {},
+  "tpc_iot": {},
+  "tpc_di": {},
+  "start_time": "2025-09-26 15:11:27.186531",
+  "end_time": "2025-09-26 15:12:22.485996"
+}

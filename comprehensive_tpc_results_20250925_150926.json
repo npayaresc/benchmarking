@@ -1,0 +1,78 @@
+{
+  "tpc_c": {
+    "duration": 10.12086296081543,
+    "total_transactions": 526,
+    "throughput_tps": 51.971852799162946,
+    "new_order_count": 318,
+    "payment_count": 208,
+    "avg_latency_ms": 5.794407750263867
+  },
+  "tpc_h": {
+    "Summary Report": {
+      "avg_ms": 21.13652229309082,
+      "min_ms": 13.767004013061523,
+      "max_ms": 28.506040573120117,
+      "median_ms": 21.13652229309082
+    },
+    "Top Products": {
+      "avg_ms": 645.3045606613159,
+      "min_ms": 629.6560764312744,
+      "max_ms": 660.9530448913574,
+      "median_ms": 645.3045606613159
+    },
+    "Customer Orders": {
+      "avg_ms": 58.684349060058594,
+      "min_ms": 58.096885681152344,
+      "max_ms": 59.271812438964844,
+      "median_ms": 58.684349060058594
+    },
+    "Order Priority": {
+      "avg_ms": 42.096614837646484,
+      "min_ms": 40.50111770629883,
+      "max_ms": 43.69211196899414,
+      "median_ms": 42.096614837646484
+    }
+  },
+  "tpc_ds": {
+    "Store Sales Analysis": {
+      "avg_ms": 1.0811090469360352,
+      "min_ms": 0.4699230194091797,
+      "max_ms": 1.6922950744628906,
+      "median_ms": 1.0811090469360352
+    },
+    "Customer Demographics": {
+      "avg_ms": 0.7534027099609375,
+      "min_ms": 0.5898475646972656,
+      "max_ms": 0.9169578552246094,
+      "median_ms": 0.7534027099609375
+    },
+    "Item Performance": {
+      "avg_ms": 0.5005598068237305,
+      "min_ms": 0.4570484161376953,
+      "max_ms": 0.5440711975097656,
+      "median_ms": 0.5005598068237305
+    }
+  },
+  "tpc_e": {
+    "total_transactions": 773,
+    "throughput_tps": 77.3,
+    "avg_latency_ms": 3.342186494755714,
+    "p99_latency_ms": 11.681079864501953
+  },
+  "tpc_iot": {
+    "total_operations": 91,
+    "throughput_ops": 9.1,
+    "avg_latency_ms": 7.128788874699519,
+    "ingestion_count": 31,
+    "analytics_count": 30,
+    "monitoring_count": 30
+  },
+  "tpc_di": {
+    "extract_avg_ms": 26.26359462738037,
+    "transform_avg_ms": 3.103017807006836,
+    "quality_check_avg_ms": 1.1954307556152344,
+    "total_operations": 6
+  },
+  "start_time": "2025-09-25 15:08:54.850821",
+  "end_time": "2025-09-25 15:09:26.711261"
+}

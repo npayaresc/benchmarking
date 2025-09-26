@@ -1,0 +1,22 @@
+{
+  "tpc_c": {},
+  "tpc_h": {},
+  "tpc_ds": {},
+  "tpc_e": {},
+  "tpc_iot": {
+    "total_operations": 137,
+    "throughput_ops": 9.133333333333333,
+    "avg_latency_ms": 7.156290277077334,
+    "ingestion_count": 51,
+    "analytics_count": 42,
+    "monitoring_count": 44
+  },
+  "tpc_di": {
+    "extract_avg_ms": 20.031213760375977,
+    "transform_avg_ms": 8.124272028605143,
+    "quality_check_avg_ms": 2.2663275400797525,
+    "total_operations": 9
+  },
+  "start_time": "2025-09-25 15:08:19.476663",
+  "end_time": "2025-09-25 15:08:34.719515"
+}

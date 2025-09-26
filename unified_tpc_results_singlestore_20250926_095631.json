@@ -1,0 +1,11 @@
+{
+  "database_type": "singlestore",
+  "tpc_c": {},
+  "tpc_h": {},
+  "tpc_ds": {},
+  "tpc_e": {},
+  "tpc_iot": {},
+  "tpc_di": {},
+  "start_time": "2025-09-26 09:55:30.758805",
+  "end_time": "2025-09-26 09:56:31.291390"
+}

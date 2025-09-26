@@ -1,0 +1,26 @@
+services:
+  mysql:
+    image: mysql:9.0
+    container_name: mysql-benchmark
+    environment:
+      MYSQL_ROOT_PASSWORD: benchmark_root_pass
+      MYSQL_DATABASE: benchmark_db
+      MYSQL_USER: benchmark_user
+      MYSQL_PASSWORD: benchmark_pass
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./init:/docker-entrypoint-initdb.d
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --max_connections=1000
+      - --innodb_buffer_pool_size=2G
+      - --innodb_log_file_size=256M
+      - --innodb_flush_log_at_trx_commit=2
+      - --innodb_flush_method=O_DIRECT
+    restart: unless-stopped
+
+volumes:
+  mysql_data:

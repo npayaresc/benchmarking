@@ -1,0 +1,57 @@
+{
+  "database_type": "singlestore",
+  "tpc_c": {
+    "total_transactions": 200,
+    "throughput_tps": 8.753729013417509,
+    "new_order_count": 200,
+    "payment_count": 0,
+    "avg_latency_ms": 219.332674741745,
+    "p99_latency_ms": 236.02792263031006,
+    "duration": 22.847405910491943
+  },
+  "tpc_h": {
+    "total_queries": 44,
+    "queries_per_second": 2.9020180266012563,
+    "avg_query_time_ms": 256.83754140680486,
+    "p99_query_time_ms": 1573.322880268097,
+    "duration": 15.161863088607788
+  },
+  "tpc_ds": {
+    "total_queries": 55,
+    "queries_per_second": 3.601423573103545,
+    "avg_query_time_ms": 221.43775766546077,
+    "p99_query_time_ms": 448.72663497924805,
+    "duration": 15.271738767623901
+  },
+  "tpc_e": {
+    "total_operations": 0,
+    "throughput_ops": 0.0,
+    "trade_orders": 0,
+    "trade_lookups": 0,
+    "market_feeds": 0,
+    "avg_latency_ms": 0,
+    "p99_latency_ms": 0,
+    "duration": 15.37791109085083
+  },
+  "tpc_iot": {
+    "total_operations": 10200,
+    "throughput_ops": 656.9908630728785,
+    "avg_latency_ms": 3.0133267442385354,
+    "p99_latency_ms": 6.723063707351685,
+    "ingestion_count": 9600,
+    "analytics_count": 600,
+    "duration": 15.525330066680908
+  },
+  "tpc_di": {
+    "total_operations": 1250,
+    "throughput_ops": 81.00768386978808,
+    "etl_loads": 1250,
+    "transformations": 0,
+    "aggregations": 0,
+    "avg_latency_ms": 6.487511825561524,
+    "p99_latency_ms": 8.913841724395752,
+    "duration": 15.43063497543335
+  },
+  "start_time": "2025-09-26T14:08:34.788416",
+  "end_time": "2025-09-26T14:10:14.718238"
+}
