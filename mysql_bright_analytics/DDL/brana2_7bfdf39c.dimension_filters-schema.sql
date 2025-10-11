@@ -1,0 +1,40 @@
+/*!40101 SET NAMES binary*/;
+/*!40014 SET FOREIGN_KEY_CHECKS=0*/;
+
+/*!40103 SET TIME_ZONE='+00:00' */;
+CREATE TABLE `dimension_filters` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `app_id` bigint unsigned NOT NULL,
+  `data_set_id` bigint unsigned DEFAULT NULL,
+  `group_by_table_column_id` bigint unsigned DEFAULT NULL,
+  `label_by_table_column_id` bigint unsigned DEFAULT NULL,
+  `sort_by_table_column_id` bigint unsigned DEFAULT NULL,
+  `sort_dir` varchar(4) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'asc',
+  `label` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `is_filter` tinyint(1) NOT NULL DEFAULT '1',
+  `is_segment` tinyint(1) NOT NULL DEFAULT '0',
+  `hash` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `v1_extref` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
+  `is_single_select` tinyint(1) NOT NULL DEFAULT '0',
+  `is_empty_hidden` tinyint(1) NOT NULL DEFAULT '0',
+  `sorting` smallint unsigned NOT NULL DEFAULT '0',
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  `created_by` int unsigned DEFAULT NULL,
+  `updated_by` int unsigned DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `dimension_filter_unique` (`app_id`,`data_set_id`,`label_by_table_column_id`,`group_by_table_column_id`,`sort_by_table_column_id`,`sort_dir`,`is_single_select`,`is_empty_hidden`),
+  KEY `dimension_filters_created_by_foreign` (`created_by`),
+  KEY `dimension_filters_updated_by_foreign` (`updated_by`),
+  KEY `dimension_filters_data_set_id_foreign` (`data_set_id`),
+  KEY `dimension_filters_group_by_table_column_id_foreign` (`group_by_table_column_id`),
+  KEY `dimension_filters_label_by_table_column_id_foreign` (`label_by_table_column_id`),
+  KEY `dimension_filters_sort_by_table_column_id_foreign` (`sort_by_table_column_id`),
+  CONSTRAINT `dimension_filters_app_id_foreign` FOREIGN KEY (`app_id`) REFERENCES `apps` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dimension_filters_created_by_foreign` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `dimension_filters_data_set_id_foreign` FOREIGN KEY (`data_set_id`) REFERENCES `data_sets` (`id`) ON DELETE RESTRICT,
+  CONSTRAINT `dimension_filters_group_by_table_column_id_foreign` FOREIGN KEY (`group_by_table_column_id`) REFERENCES `table_columns` (`id`) ON DELETE RESTRICT,
+  CONSTRAINT `dimension_filters_label_by_table_column_id_foreign` FOREIGN KEY (`label_by_table_column_id`) REFERENCES `table_columns` (`id`) ON DELETE RESTRICT,
+  CONSTRAINT `dimension_filters_sort_by_table_column_id_foreign` FOREIGN KEY (`sort_by_table_column_id`) REFERENCES `table_columns` (`id`) ON DELETE RESTRICT,
+  CONSTRAINT `dimension_filters_updated_by_foreign` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB AUTO_INCREMENT=207 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

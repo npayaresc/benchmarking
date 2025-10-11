@@ -1,0 +1,42 @@
+-- SingleStore DDL Migration (Compatibility Version)
+-- Source: brana2_7bfdf39c.transaction_lines_c48-schema.sql
+-- Migrated from MySQL to SingleStore
+--
+-- Notes:
+--   - Foreign keys are reference-only (not enforced)
+--   - Storage engine chosen based on table usage pattern
+--   - Shard keys added for distributed performance
+--   - Original partitioning converted to shard keys
+
+SET NAMES binary;
+SET FOREIGN_KEY_CHECKS=0;
+
+SET TIME_ZONE='+00:00' ;
+CREATE TABLE `transaction_lines_c48` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `hash` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'md5 hash of all unique columns.',
+  `count` int unsigned NOT NULL,
+  `date` date NOT NULL,
+  `ds_17_amount` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `ds_17_amount_neg` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `countries_1_id` bigint unsigned DEFAULT NULL COMMENT 'FK to countries',
+  `companies_2_id` bigint unsigned DEFAULT NULL COMMENT 'FK to companies',
+  `dossiers_3_id` bigint unsigned DEFAULT NULL COMMENT 'FK to dossiers',
+  `dates_5_id` bigint unsigned DEFAULT NULL COMMENT 'FK to dates',
+  `postings_15_id` bigint unsigned DEFAULT NULL COMMENT 'FK to postings_tc1',
+  `accounts_11_id` bigint unsigned DEFAULT NULL COMMENT 'FK to accounts_tc3',
+  `structure_line_id` bigint unsigned DEFAULT NULL COMMENT 'FK to structure_lines',
+  PRIMARY KEY (`id`,`date`),
+  KEY `idx_cluster_356` (`countries_1_id`),
+  KEY `idx_cluster_357` (`companies_2_id`),
+  KEY `idx_cluster_358` (`dossiers_3_id`),
+  KEY `idx_cluster_359` (`dates_5_id`),
+  KEY `idx_cluster_360` (`postings_15_id`),
+  KEY `idx_cluster_361` (`accounts_11_id`),
+  KEY `structure_line_id` (`structure_line_id`),
+  SORT KEY (`date`)
+
+,
+  SHARD KEY (`date`) /* Added for distributed performance */
+) /* ENGINE=InnoDB */ -- Converted to COLUMNSTORE /* AUTO_INCREMENT=15294 - SingleStore handles this in distributed mode */ COLUMNSTORE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+;

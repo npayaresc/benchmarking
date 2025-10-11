@@ -1,0 +1,43 @@
+/*!40101 SET NAMES binary*/;
+/*!40014 SET FOREIGN_KEY_CHECKS=0*/;
+
+/*!40103 SET TIME_ZONE='+00:00' */;
+CREATE TABLE `cash_plannings` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `data_source_id` bigint unsigned DEFAULT NULL,
+  `budget_scenario_id` bigint unsigned DEFAULT NULL,
+  `budget_status_id` bigint unsigned DEFAULT NULL,
+  `cash_layer_id` bigint unsigned NOT NULL,
+  `cash_type_id` bigint unsigned NOT NULL,
+  `structure_id` bigint unsigned DEFAULT NULL,
+  `extref` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
+  `nr` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `document_date` date NOT NULL,
+  `description` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
+  `input_type` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'value',
+  `value` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `multiplier` decimal(20,4) NOT NULL DEFAULT '1.0000',
+  `budget_period` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'end_of_month',
+  `budget_period_day` smallint unsigned NOT NULL DEFAULT '1',
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  `created_by` int unsigned DEFAULT NULL,
+  `updated_by` int unsigned DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `cash_plannings_budget_scenario_id_foreign` (`budget_scenario_id`),
+  KEY `cash_plannings_budget_status_id_foreign` (`budget_status_id`),
+  KEY `cash_plannings_cash_layer_id_foreign` (`cash_layer_id`),
+  KEY `cash_plannings_cash_type_id_foreign` (`cash_type_id`),
+  KEY `cash_plannings_structure_id_foreign` (`structure_id`),
+  KEY `cash_plannings_created_by_foreign` (`created_by`),
+  KEY `cash_plannings_updated_by_foreign` (`updated_by`),
+  KEY `cash_plannings_data_source_id_foreign` (`data_source_id`),
+  CONSTRAINT `cash_plannings_budget_scenario_id_foreign` FOREIGN KEY (`budget_scenario_id`) REFERENCES `budget_scenarios` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `cash_plannings_budget_status_id_foreign` FOREIGN KEY (`budget_status_id`) REFERENCES `budget_statuses` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `cash_plannings_cash_layer_id_foreign` FOREIGN KEY (`cash_layer_id`) REFERENCES `cash_layers` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `cash_plannings_cash_type_id_foreign` FOREIGN KEY (`cash_type_id`) REFERENCES `cash_types` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `cash_plannings_created_by_foreign` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `cash_plannings_data_source_id_foreign` FOREIGN KEY (`data_source_id`) REFERENCES `data_sources` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `cash_plannings_structure_id_foreign` FOREIGN KEY (`structure_id`) REFERENCES `structures` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `cash_plannings_updated_by_foreign` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB AUTO_INCREMENT=23 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

@@ -1,0 +1,19 @@
+/*!40101 SET NAMES binary*/;
+/*!40014 SET FOREIGN_KEY_CHECKS=0*/;
+
+/*!40103 SET TIME_ZONE='+00:00' */;
+CREATE TABLE `conso_group_limitations` (
+  `id` int unsigned NOT NULL AUTO_INCREMENT,
+  `app_id` bigint unsigned NOT NULL,
+  `conso_group_id` bigint unsigned NOT NULL,
+  `user_id` int unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `conso_group_limitations_app_id_foreign` (`app_id`),
+  KEY `conso_group_limitations_conso_group_id_foreign` (`conso_group_id`),
+  KEY `conso_group_limitations_user_id_foreign` (`user_id`),
+  CONSTRAINT `conso_group_limitations_app_id_foreign` FOREIGN KEY (`app_id`) REFERENCES `apps` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `conso_group_limitations_conso_group_id_foreign` FOREIGN KEY (`conso_group_id`) REFERENCES `conso_groups` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `conso_group_limitations_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

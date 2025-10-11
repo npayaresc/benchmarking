@@ -1,0 +1,450 @@
+✓ Using singlestoredb native driver
+====================================================================================================
+🚀 SINGLESTORE SCHEMA DEPLOYMENT
+====================================================================================================
+
+📋 Loading configuration from .env...
+
+📍 Environment: CLOUD
+
+🔌 Connecting to SingleStore...
+✓ Connected to svc-0e85c7f0-e214-4dae-b050-d2c14e7290c4-dml.aws-virginia-8.svc.singlestore.com:3306
+
+📦 Creating database: brana2_7bfdf39c
+⚠️  Database creation note: 1007: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Can't create database 'brana2_7bfdf39c'; database exists
+   (This may be OK if database already exists)
+
+🔌 Reconnecting to database: brana2_7bfdf39c...
+
+🔌 Connection closed
+✓ Connected to svc-0e85c7f0-e214-4dae-b050-d2c14e7290c4-dml.aws-virginia-8.svc.singlestore.com:3306
+
+🗑️  Dropping all existing tables...
+Found 251 tables to drop
+  Dropped 50/251 tables...
+  Dropped 100/251 tables...
+  Dropped 150/251 tables...
+  Dropped 200/251 tables...
+  Dropped 250/251 tables...
+✓ Dropped 251 tables
+
+🔨 Deploying schema...
+
+📝 Found 377 DDL files to execute
+====================================================================================================
+[  1/377] Creating account_group_structure_line-schema... ✓
+[  2/377] Creating account_groups-schema... ✓
+[  3/377] Creating accounts-schema... ✓
+[  4/377] Creating accounts_tc3-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'company_id' doesn't exist in table
+[  5/377] Creating adjustment_journal_app-schema... ✓
+[  6/377] Creating adjustment_journals-schema... ✓
+[  7/377] Creating admin_limitation_dossier-schema... ✓
+[  8/377] Creating admin_limitations-schema... ✓
+[  9/377] Creating aging_lines-schema... ✓
+[ 10/377] Creating aging_lines_c10-schema... ✓
+[ 11/377] Creating aging_lines_c9-schema... ✓
+[ 12/377] Creating aging_lines_tc5-schema... ✓
+[ 13/377] Creating aging_terms-schema... ✓
+[ 14/377] Creating app_data_limitation-schema... ✓
+[ 15/377] Creating app_data_set-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[ 16/377] Creating app_default_gl_accounts-schema... ✓
+[ 17/377] Creating app_fact_data_set-schema... ✓
+[ 18/377] Creating app_metric_group-schema... ✓
+[ 19/377] Creating app_structure-schema... ✓
+[ 20/377] Creating applications-schema... ✓
+[ 21/377] Creating apps-schema... ✓
+[ 22/377] Creating book_periods-schema... ✓
+[ 23/377] Creating book_years-schema... ✓
+[ 24/377] Creating budget_item_x_input_table-schema... ✓
+[ 25/377] Creating budget_items-schema... ✓
+[ 26/377] Creating budget_items_tc11-schema... ✓
+[ 27/377] Creating budget_layer_budget_scenario-schema... ✓
+[ 28/377] Creating budget_layer_budget_scenario_tc12-schema... ✓
+[ 29/377] Creating budget_layers-schema... ✓
+[ 30/377] Creating budget_lines-schema... ✓
+[ 31/377] Creating budget_lines_c42-schema... ✓
+[ 32/377] Creating budget_scenarios-schema... ✓
+[ 33/377] Creating budget_statuses-schema... ✓
+[ 34/377] Creating budget_types-schema... ✓
+[ 35/377] Creating budgets-schema... ✓
+[ 36/377] Creating budgets_tc13-schema... ✓
+[ 37/377] Creating calendar_period_groupings-schema... ✓
+[ 38/377] Creating calendar_table_column-schema... ✓
+[ 39/377] Creating calendars-schema... ✓
+[ 40/377] Creating cash_actuals-schema... ✓
+[ 41/377] Creating cash_layers-schema... ✓
+[ 42/377] Creating cash_lines-schema... ✓
+[ 43/377] Creating cash_planning_dossier-schema... ✓
+[ 44/377] Creating cash_planning_lines-schema... ✓
+[ 45/377] Creating cash_planning_structure_line-schema... ✓
+[ 46/377] Creating cash_plannings-schema... ✓
+[ 47/377] Creating cash_type_structure_line-schema... ✓
+[ 48/377] Creating cash_types-schema... ✓
+[ 49/377] Creating cluster_table_columns-schema... ✓
+[ 50/377] Creating cluster_table_data_set-schema... ✓
+[ 51/377] Creating cluster_table_filter-schema... ✓
+[ 52/377] Creating cluster_table_sources-schema... ✓
+[ 53/377] Creating cluster_tables-schema... ✓
+[ 54/377] Creating comment_data_set_columns-schema... ✓
+[ 55/377] Creating comment_data_sets-schema... ✓
+[ 56/377] Creating companies-schema... ✓
+[ 57/377] Creating company_acquisitions-schema... ✓
+[ 58/377] Creating company_locks-schema... ✓
+[ 59/377] Creating company_transactions-schema... ✓
+[ 60/377] Creating connections-schema... ✓
+[ 61/377] Creating connectors-schema... ✓
+[ 62/377] Creating conso_company_period_overrules-schema... ✓
+[ 63/377] Creating conso_company_period_subtotals-schema... ✓
+[ 64/377] Creating conso_company_period_totals-schema... ✓
+[ 65/377] Creating conso_company_periods-schema... ✗ 1706: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Feature 'Multiple HASH indices on the same columns' is not supported by SingleStore.
+[ 66/377] Creating conso_equities-schema... ✓
+[ 67/377] Creating conso_equity_amortization_group_gl_accounts-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'dossier_id' doesn't exist in table
+[ 68/377] Creating conso_equity_amortization_groups-schema... ✓
+[ 69/377] Creating conso_equity_goodwill_lines-schema... ✓
+[ 70/377] Creating conso_group_conso_period-schema... ✓
+[ 71/377] Creating conso_group_limitations-schema... ✓
+[ 72/377] Creating conso_groups-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'dossier_id' doesn't exist in table
+[ 73/377] Creating conso_levels-schema... ✓
+[ 74/377] Creating conso_period_workflow-schema... ✓
+[ 75/377] Creating conso_periods-schema... ✓
+[ 76/377] Creating cost_centers-schema... ✓
+[ 77/377] Creating cost_centers_tc9-schema... ✓
+[ 78/377] Creating cost_units-schema... ✓
+[ 79/377] Creating cost_units_tc10-schema... ✓
+[ 80/377] Creating countries-schema... ✓
+[ 81/377] Creating course_video-schema... ✓
+[ 82/377] Creating courses-schema... ✓
+[ 83/377] Creating currencies-schema... ✓
+[ 84/377] Creating currency_rates-schema... ✓
+[ 85/377] Creating currency_reporting_currency-schema... ✓
+[ 86/377] Creating data_limitation_values-schema... ✓
+[ 87/377] Creating data_limitations-schema... ✓
+[ 88/377] Creating data_load_data_source-schema... ✓
+[ 89/377] Creating data_load_items-schema... ✓
+[ 90/377] Creating data_load_scheduled_task_items-schema... ✓
+[ 91/377] Creating data_load_scheduled_tasks-schema... ✓
+[ 92/377] Creating data_loads-schema... ✓
+[ 93/377] Creating data_ranges-schema... ✓
+[ 94/377] Creating data_schema_components-schema... ✓
+[ 95/377] Creating data_set_compression_clusters-schema... ✓
+[ 96/377] Creating data_set_compression_dossier-schema... ✓
+[ 97/377] Creating data_set_compression_table_column-schema... ✓
+[ 98/377] Creating data_set_compressions-schema... ✓
+[ 99/377] Creating data_set_related_data_set-schema... ✓
+[100/377] Creating data_set_relation_conditions-schema... ✓
+[101/377] Creating data_set_relation_fact_data_set-schema... ✓
+[102/377] Creating data_set_relations-schema... ✓
+[103/377] Creating data_set_schema_positions-schema... ✓
+[104/377] Creating data_sets-schema... ✓
+[105/377] Creating data_source_columns-schema... ✓
+[106/377] Creating data_source_dossier-schema... ✓
+[107/377] Creating data_source_filters-schema... ✓
+[108/377] Creating data_source_load_filters-schema... ✓
+[109/377] Creating data_source_parameters-schema... ✓
+[110/377] Creating data_source_table-schema... ✓
+[111/377] Creating data_sources-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'dossier_id' doesn't exist in table
+[112/377] Creating data_types-schema... ✓
+[113/377] Creating date_sequences-schema... ✓
+[114/377] Creating dates-schema... ✓
+[115/377] Creating dates_tc4-schema... ✓
+[116/377] Creating dimension_filter_segment_preset-schema... ✓
+[117/377] Creating dimension_filters-schema... ✓
+[118/377] Creating dimension_labels-schema... ✓
+[119/377] Creating dimension_topics-schema... ✓
+[120/377] Creating dimensions-schema... ✓
+[121/377] Creating dossier_analytical_dimensions-schema... ✓
+[122/377] Creating dossier_health_check-schema... ✓
+[123/377] Creating dossier_mapping-schema... ✓
+[124/377] Creating dossier_mapping_template-schema... ✓
+[125/377] Creating dossier_workflow-schema... ✓
+[126/377] Creating dossiers-schema... ✗ 1706: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Feature 'Multiple HASH indices on the same columns' is not supported by SingleStore.
+[127/377] Creating dossiers_tc7-schema... ✓
+[128/377] Creating dynamic_metrics-schema... ✓
+[129/377] Creating employees-schema... ✓
+[130/377] Creating excluded_postings-schema... ✓
+[131/377] Creating external_pipelines-schema... ✓
+[132/377] Creating external_saldos-schema... ✓
+[133/377] Creating failed_jobs-schema... ✓
+[134/377] Creating files-schema... ✓
+[135/377] Creating filter_lines-schema... ✓
+[136/377] Creating filters-schema... ✓
+[137/377] Creating geolocations-schema... ✓
+[138/377] Creating gl_account_gl_account_tag-schema... ✓
+[139/377] Creating gl_account_ic_gl_account-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'dossier_id' doesn't exist in table
+[140/377] Creating gl_account_tag_gl_account_template_line-schema... ✓
+[141/377] Creating gl_account_tag_matching_group-schema... ✓
+[142/377] Creating gl_account_tags-schema... ✓
+[143/377] Creating gl_account_template_lines-schema... ✓
+[144/377] Creating gl_account_templates-schema... ✓
+[145/377] Creating gl_accounts-schema... ✓
+[146/377] Creating health_check_batches-schema... ✓
+[147/377] Creating health_check_items-schema... ✓
+[148/377] Creating health_check_result_items-schema... ✓
+[149/377] Creating health_check_results-schema... ✓
+[150/377] Creating health_checks-schema... ✓
+[151/377] Creating historical_transaction_lines-schema... ✓
+[152/377] Creating ic_excluded_transaction_lines-schema... ✓
+[153/377] Creating ic_match_lines-schema... ✓
+[154/377] Creating ic_matches-schema... ✓
+[155/377] Creating ic_partners-schema... ✓
+[156/377] Creating ic_transaction_line_match_suggestions-schema... ✓
+[157/377] Creating ic_transaction_lines-schema... ✓
+[158/377] Creating ic_variance_lines-schema... ✓
+[159/377] Creating ic_variances-schema... ✓
+[160/377] Creating input_table_type_groups-schema... ✓
+[161/377] Creating input_table_types-schema... ✓
+[162/377] Creating input_tables-schema... ✓
+[163/377] Creating input_translations-schema... ✓
+[164/377] Creating journal_category_matching_group-schema... ✓
+[165/377] Creating journals-schema... ✓
+[166/377] Creating locked_transaction_lines-schema... ✓
+[167/377] Creating mapping_groups-schema... ✓
+[168/377] Creating mapping_line_suggestions-schema... ✓
+[169/377] Creating mapping_rules-schema... ✓
+[170/377] Creating mapping_template_lines-schema... ✓
+[171/377] Creating mapping_templates-schema... ✓
+[172/377] Creating mappings-schema... ✓
+[173/377] Creating matching_groups-schema... ✓
+[174/377] Creating measure_lines-schema... ✓
+[175/377] Creating measures-schema... ✓
+[176/377] Creating metric_group_used_metric_group-schema... ✓
+[177/377] Creating metric_groups-schema... ✓
+[178/377] Creating migrations-schema... ✓
+[179/377] Creating model_has_calendars-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[180/377] Creating model_has_dimension_filters-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[181/377] Creating model_has_dimensions-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[182/377] Creating model_has_filters-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[183/377] Creating model_has_module-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[184/377] Creating model_has_periods-schema... ✓
+[185/377] Creating model_has_permissions-schema... ✓
+[186/377] Creating model_has_roles-schema... ✓
+[187/377] Creating modules-schema... ✓
+[188/377] Creating notifications-schema... ✓
+[189/377] Creating oauth_access_tokens-schema... ✓
+[190/377] Creating oauth_auth_codes-schema... ✓
+[191/377] Creating oauth_clients-schema... ✓
+[192/377] Creating oauth_personal_access_clients-schema... ✓
+[193/377] Creating oauth_refresh_tokens-schema... ✓
+[194/377] Creating payment_terms-schema... ✓
+[195/377] Creating pending_task_items-schema... ✓
+[196/377] Creating pending_tasks-schema... ✓
+[197/377] Creating period_lines-schema... ✓
+[198/377] Creating periodicities-schema... ✓
+[199/377] Creating periods-schema... ✓
+[200/377] Creating permissions-schema... ✓
+[201/377] Creating postings-schema... ✓
+[202/377] Creating postings_tc1-schema... ✓
+[203/377] Creating postings_tc6-schema... ✓
+[204/377] Creating projects-schema... ✓
+[205/377] Creating ratio_lines-schema... ✓
+[206/377] Creating ratios-schema... ✓
+[207/377] Creating references-schema... ✓
+[208/377] Creating role_has_permissions-schema... ✓
+[209/377] Creating roles-schema... ✓
+[210/377] Creating segment_presets-schema... ✓
+[211/377] Creating service_accounts-schema... ✓
+[212/377] Creating sessions-schema... ✓
+[213/377] Creating settings-schema... ✓
+[214/377] Creating structure_levels-schema... ✓
+[215/377] Creating structure_line_mappings-schema... ✓
+[216/377] Creating structure_line_structure_tag-schema... ✓
+[217/377] Creating structure_lines-schema... ✓
+[218/377] Creating structure_tags-schema... ✓
+[219/377] Creating structures-schema... ✓
+[220/377] Creating table_column_input_options-schema... ✓
+[221/377] Creating table_column_lines-schema... ✓
+[222/377] Creating table_column_mappings-schema... ✓
+[223/377] Creating table_column_table_compression-schema... ✓
+[224/377] Creating table_columns-schema... ✓
+[225/377] Creating table_compressions-schema... ✓
+[226/377] Creating table_groups-schema... ✓
+[227/377] Creating tables-schema... ✓
+[228/377] Creating tax_rates-schema... ✓
+[229/377] Creating template_has_model-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[230/377] Creating templates-schema... ✓
+[231/377] Creating thread_anomalies-schema... ✓
+[232/377] Creating thread_comments-schema... ✓
+[233/377] Creating thread_model_filters-schema... ✓
+[234/377] Creating threads-schema... ✓
+[235/377] Creating transaction_lines-schema... ✓
+[236/377] Creating transaction_lines_c1-schema... ✓
+[237/377] Creating transaction_lines_c11-schema... ✓
+[238/377] Creating transaction_lines_c12-schema... ✓
+[239/377] Creating transaction_lines_c13-schema... ✓
+[240/377] Creating transaction_lines_c2-schema... ✓
+[241/377] Creating transaction_lines_c20-schema... ✓
+[242/377] Creating transaction_lines_c21-schema... ✓
+[243/377] Creating transaction_lines_c22-schema... ✓
+[244/377] Creating transaction_lines_c23-schema... ✓
+[245/377] Creating transaction_lines_c26-schema... ✓
+[246/377] Creating transaction_lines_c29-schema... ✓
+[247/377] Creating transaction_lines_c3-schema... ✓
+[248/377] Creating transaction_lines_c30-schema... ✓
+[249/377] Creating transaction_lines_c31-schema... ✓
+[250/377] Creating transaction_lines_c32-schema... ✓
+[251/377] Creating transaction_lines_c33-schema... ✓
+[252/377] Creating transaction_lines_c34-schema... ✓
+[253/377] Creating transaction_lines_c35-schema... ✓
+[254/377] Creating transaction_lines_c37-schema... ✓
+[255/377] Creating transaction_lines_c38-schema... ✓
+[256/377] Creating transaction_lines_c39-schema... ✓
+[257/377] Creating transaction_lines_c4-schema... ✓
+[258/377] Creating transaction_lines_c40-schema... ✓
+[259/377] Creating transaction_lines_c41-schema... ✓
+[260/377] Creating transaction_lines_c43-schema... ✓
+[261/377] Creating transaction_lines_c44-schema... ✓
+[262/377] Creating transaction_lines_c45-schema... ✓
+[263/377] Creating transaction_lines_c46-schema... ✓
+[264/377] Creating transaction_lines_c47-schema... ✓
+[265/377] Creating transaction_lines_c48-schema... ✓
+[266/377] Creating transaction_lines_c7-schema... ✓
+[267/377] Creating transaction_lines_c8-schema... ✓
+[268/377] Creating transaction_lines_tc2-schema... ✓
+[269/377] Creating user_video-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[270/377] Creating users-schema... ✓
+[271/377] Creating videos-schema... ✓
+[272/377] Creating view_columns-schema... ✓
+[273/377] Creating view_groups-schema... ✓
+[274/377] Creating views-schema... ✓
+[275/377] Creating w_conso_ic_partners-schema... ✓
+[276/377] Creating w_conso_ic_partners_first_periods-schema... ✓
+[277/377] Creating webhook_calls-schema... ✓
+[278/377] Creating webhook_events-schema... ✓
+[279/377] Creating webhook_subscriptions-schema... ✓
+[280/377] Creating widget_columns-schema... ✓
+[281/377] Creating widget_dimensions-schema... ✓
+[282/377] Creating widget_options-schema... ✓
+[283/377] Creating widget_positions-schema... ✓
+[284/377] Creating widget_serie_conditions-schema... ✓
+[285/377] Creating widget_serie_groups-schema... ✓
+[286/377] Creating widget_series-schema... ✓
+[287/377] Creating widgets-schema... ✓
+[288/377] Creating workflow_conso_methods-schema... ✓
+[289/377] Creating workflows-schema... ✓
+[290/377] Creating x_book_lines-schema... ✓
+[291/377] Creating x_book_periods-schema... ✓
+[292/377] Creating x_budget_cluster_1-schema... ✓
+[293/377] Creating x_budget_cluster_2-schema... ✓
+[294/377] Creating x_budget_cluster_5-schema... ✓
+[295/377] Creating x_budget_cluster_7-schema... ✓
+[296/377] Creating x_budget_import_1-schema... ✓
+[297/377] Creating x_budget_import_2-schema... ✓
+[298/377] Creating x_budget_import_5-schema... ✓
+[299/377] Creating x_budget_import_7-schema... ✓
+[300/377] Creating x_cash_lines-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'date' doesn't exist in table
+[301/377] Creating x_cluster_01988f81215642f288df65de04ac4684-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[302/377] Creating x_cluster_06bc62e40bc6d2c2dbb5d66d0356839a-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[303/377] Creating x_cluster_115e3d0c9490d72a77ed8f50fedd6271-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[304/377] Creating x_cluster_16f856b420d00f8e1f0d7c9c520c061f-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[305/377] Creating x_cluster_2b0baee71bad4f80a01b6e3ba86e2e47-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[306/377] Creating x_cluster_300cfc690dcd9d0d9f5ea747b277441c-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[307/377] Creating x_cluster_486ce830b24a1b4522baa45d0e7c5436-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[308/377] Creating x_cluster_542bac18644607b7f860612f1f5627c3-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[309/377] Creating x_cluster_6e4e69441d1d6d837944723ef27c4df5-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[310/377] Creating x_cluster_70c78f8c9412278cf3f038cd47b52532-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[311/377] Creating x_cluster_8ad6616a3196bbacb315a1bf0773336a-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[312/377] Creating x_cluster_abb40a4ebc652e1bb58f7b283950ae5d-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[313/377] Creating x_cluster_b8f29352c6a5ed781f9770776c0a5f71-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[314/377] Creating x_cluster_bc26e3bcb58bc744cb9543f348db4b12-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[315/377] Creating x_cluster_bf6aafa0a479cbf17fa467ae0db593d4-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[316/377] Creating x_cluster_bfa048a72ad722862119405831caae93-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[317/377] Creating x_cluster_c03f66a86e21bf3e96092e8d4526143a-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[318/377] Creating x_cluster_c0c7473b1046566df6e84fe84b8dcb1f-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[319/377] Creating x_cluster_cb08b76a3d5c55ad4ac246eafcad68bf-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[320/377] Creating x_cluster_d0c2da4b8c74a167b8542244e9bb221f-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[321/377] Creating x_cluster_d0d4f14ab95bad7f0fb0e9e7ba4ca2fe-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[322/377] Creating x_cluster_df6dc657a7f7457dc996c39b1403b117-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[323/377] Creating x_cluster_e737c2aad9a3b757cfbea6e867e710c7-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[324/377] Creating x_cluster_ee810922807fccee9e1e5bdbdb9895c6-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[325/377] Creating x_cluster_f90ac97b7ba03cbc1d0b731f220a7272-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[326/377] Creating x_cluster_fed776853b46c91e9de97aee6458d639-schema... ✗ 1072: Forwarding Error (node-0e85c7f0-e214-4dae-a205-874bddb4bfea-master-0.svc-0e85c7f0-e214-4dae-a205-874bddb4bfea:3306): Key column 'id' doesn't exist in table
+[327/377] Creating x_comment_data_set_1-schema... ✓
+[328/377] Creating x_comment_data_set_2-schema... ✓
+[329/377] Creating x_comment_data_set_3-schema... ✓
+[330/377] Creating x_currency_rates-schema... ✓
+[331/377] Creating x_input_table_1-schema... ✓
+[332/377] Creating x_input_table_10-schema... ✓
+[333/377] Creating x_input_table_3-schema... ✓
+[334/377] Creating x_input_table_6-schema... ✓
+[335/377] Creating x_input_table_7-schema... ✓
+[336/377] Creating x_input_table_8-schema... ✓
+[337/377] Creating x_input_table_9-schema... ✓
+[338/377] Creating x_mapping_1_group_lines-schema... ✓
+[339/377] Creating x_mapping_1_groups-schema... ✓
+[340/377] Creating x_mapping_1_lines-schema... ✓
+[341/377] Creating x_mapping_2_lines-schema... ✓
+[342/377] Creating x_mapping_5_lines-schema... ✓
+[343/377] Creating x_structure_level_13_lines-schema... ✓
+[344/377] Creating x_structure_level_14_lines-schema... ✓
+[345/377] Creating x_structure_level_15_lines-schema... ✓
+[346/377] Creating x_structure_level_16_lines-schema... ✓
+[347/377] Creating x_structure_level_25_lines-schema... ✓
+[348/377] Creating x_structure_level_26_lines-schema... ✓
+[349/377] Creating x_structure_level_27_lines-schema... ✓
+[350/377] Creating x_structure_level_28_lines-schema... ✓
+[351/377] Creating x_structure_level_29_lines-schema... ✓
+[352/377] Creating x_structure_level_30_lines-schema... ✓
+[353/377] Creating x_structure_level_31_lines-schema... ✓
+[354/377] Creating x_structure_level_32_lines-schema... ✓
+[355/377] Creating x_structure_level_33_lines-schema... ✓
+[356/377] Creating x_structure_level_34_lines-schema... ✓
+[357/377] Creating x_structure_level_35_lines-schema... ✓
+[358/377] Creating x_structure_level_36_lines-schema... ✓
+[359/377] Creating x_structure_level_38_lines-schema... ✓
+[360/377] Creating x_structure_level_39_lines-schema... ✓
+[361/377] Creating x_structure_level_40_lines-schema... ✓
+[362/377] Creating x_structure_level_41_lines-schema... ✓
+[363/377] Creating x_structure_level_43_lines-schema... ✓
+[364/377] Creating x_structure_level_44_lines-schema... ✓
+[365/377] Creating x_structure_level_45_lines-schema... ✓
+[366/377] Creating x_structure_level_46_lines-schema... ✓
+[367/377] Creating y_caching_gl_account_names-schema... ✓
+[368/377] Creating y_classification_tussentabel-schema... ✓
+[369/377] Creating y_dim_trans_type-schema... ✓
+[370/377] Creating y_esg_employees-schema... ✓
+[371/377] Creating y_esg_energy-schema... ✓
+[372/377] Creating y_esg_fleet-schema... ✓
+[373/377] Creating y_esg_mvp-schema... ✓
+[374/377] Creating y_gl_account_general-schema... ✓
+[375/377] Creating y_gl_accounts_initial-schema... ✓
+[376/377] Creating y_quantities_input-schema... ✓
+[377/377] Creating y_translations_fr-schema... ✓
+
+====================================================================================================
+🔍 VERIFYING DEPLOYMENT
+====================================================================================================
+
+📊 Tables Created: 335
+
+📦 Storage Engines:
+   ROWSTORE: 335 tables
+
+🔑 Shard Keys: 0 tables
+
+✅ Deployment verification successful!
+
+====================================================================================================
+📈 DEPLOYMENT SUMMARY
+====================================================================================================
+
+  Database:              brana2_7bfdf39c
+  Host:                  svc-0e85c7f0-e214-4dae-b050-d2c14e7290c4-dml.aws-virginia-8.svc.singlestore.com:3306
+  Files Executed:        335
+  Files Failed:          42
+  Tables Created:        335
+  Duration:              212.95 seconds
+
+⚠️  Deployment completed with 42 errors
+
+====================================================================================================
+🔗 CONNECTION INFORMATION
+====================================================================================================
+
+  Connect via CLI:
+    mysql -h svc-0e85c7f0-e214-4dae-b050-d2c14e7290c4-dml.aws-virginia-8.svc.singlestore.com -P 3306 -u admin -p brana2_7bfdf39c
+
+  Password: de|7VtDki2wnet276zlz{n9
+
+====================================================================================================
+
+🔌 Connection closed

@@ -1,0 +1,43 @@
+-- SingleStore DDL Migration (Compatibility Version)
+-- Source: brana2_7bfdf39c.x_budget_import_7-schema.sql
+-- Migrated from MySQL to SingleStore
+--
+-- Notes:
+--   - Foreign keys are reference-only (not enforced)
+--   - Storage engine chosen based on table usage pattern
+--   - Shard keys added for distributed performance
+--   - Original partitioning converted to shard keys
+
+SET NAMES binary;
+SET FOREIGN_KEY_CHECKS=0;
+
+SET TIME_ZONE='+00:00' ;
+CREATE TABLE `x_budget_import_7` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `data_source_id` bigint unsigned DEFAULT NULL,
+  `dossier_id` bigint unsigned DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  `structure_id` bigint unsigned DEFAULT '0',
+  `budget_status_id` bigint unsigned DEFAULT '1',
+  `structure_line_id` bigint unsigned DEFAULT '0',
+  `gl_account_extref` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
+  `budget_scenario` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'Default case',
+  `budget_layer` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'Default',
+  `budget_info` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
+  `budget_item_name` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'Item 1',
+  `budget_item_info` text COLLATE utf8mb4_unicode_ci NOT NULL,
+  `year` int NOT NULL DEFAULT '2010',
+  `month` int NOT NULL DEFAULT '1',
+  `version` int NOT NULL DEFAULT '1',
+  `currency_code` varchar(16) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '',
+  `amount` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `p` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `q` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `q2` decimal(20,4) NOT NULL DEFAULT '0.0000',
+  `account_extref` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '' COMMENT 'Used in budget item',
+  PRIMARY KEY (`dossier_id`, `id`),
+  KEY `x_budget_import_7_dossier_id_foreign` (`dossier_id`),
+  KEY `data_source_id_dossier_id` (`data_source_id`,`dossier_id`),
+  SHARD KEY (`dossier_id`) /* Added for distributed performance */
+) /* ENGINE=InnoDB */ -- Converted to ROWSTORE ROWSTORE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
